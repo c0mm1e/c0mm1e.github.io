@@ -1,0 +1,1 @@
+var e=`light`,t=`dark`,n=`auto`,r=e,i=`theme-choice`,a=3.5;export{a,e as i,t as n,i as o,r,n as t};
