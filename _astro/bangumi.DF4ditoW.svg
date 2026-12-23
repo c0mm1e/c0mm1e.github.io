@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Bangumi 的小電視，按官方圖形描的單色版，顏色跟著文字走 -->
+  <path fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" d="M47 4L98 62M154 4L117 62"/>
+  <path fill="currentColor" d="M85 68L93 58Q95 55 99 55H115Q119 55 121 58L129 68Z"/>
+  <path fill="currentColor" fill-rule="evenodd" d="M30 66H170A22 22 0 0 1 192 88V160A22 22 0 0 1 170 182H106L83 197Q73 203 74 193L79 182H30A22 22 0 0 1 8 160V88A22 22 0 0 1 30 66ZM42 74A14 14 0 0 0 28 88V153A14 14 0 0 0 42 167H92L84 186Q81 193 88 188L114 167H166A14 14 0 0 0 180 153V88A14 14 0 0 0 166 74Z"/>
+  <g fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M51 92L76 104L49 116M171 92L146 104L173 116"/>
+    <path d="M48 127H78M48 141H78M143 127H173M143 141H173"/>
+    <path d="M95 108H125L110 134Z"/>
+  </g>
+</svg>
